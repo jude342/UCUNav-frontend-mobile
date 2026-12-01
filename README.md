@@ -74,3 +74,5 @@ Map location requires buildings with GPS latitude/longitude and matching map pos
 
 Only public client configuration, such as EXPO_PUBLIC_API_URL, belongs in the mobile app environment. Keep API secrets such as GEMINI_API_KEY, database credentials, and email credentials on the backend. Do not commit local .env files, user tokens, or credentials.
 
+[Visit GitHub Backend](https://github.com/jude342/UCUNav-backend) <br>
+[Visit GitHub Admin](https://github.com/jude342/UCUNav-frontend-admin)
